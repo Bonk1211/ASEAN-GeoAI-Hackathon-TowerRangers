@@ -19,6 +19,8 @@
 
 ---
 
+**Recognition:** 1st Runner-Up and ASEAN Best Spatial Intelligence Award — ASEAN GeoAI Fusion 2026.
+
 ## Overview
 
 TowerRangers is a geospatial maintenance-planning prototype for Malaysian telecom infrastructure. It brings tower locations, satellite observations, terrain, environmental exposure, and condition signals into one workflow: **detect → decide → dispatch**.
@@ -290,3 +292,4 @@ Some concept and planning documents describe earlier iterations. The current imp
 Built by **Team TowerRangers · HACK-MY-093** for **ASEAN GeoAI Fusion 2026**, Innovation Track.
 
 The project uses open data from contributors and providers including OpenStreetMap, Copernicus, the Alaska Satellite Facility, WorldPop, ITU, and the Sunway cellular dataset authors. Dataset-specific attribution, licenses, versions, and limitations are recorded in the [pilot source registry](data/pilot_sunway/source_registry.csv) and [regional source inventory](data/real_sources/README.md).
+
